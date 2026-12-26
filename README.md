@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**MuneebAlrsady/MuneebAlrsady** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Muneeb Al-Rsady 👋
 
-Here are some ideas to get you started:
+### Cyber & Information Security Student | UTAS | Oman 🇴🇲
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- Advanced Diploma student in Cyber and Information Security
+- Expected graduation: 2028
+- Interested in cybersecurity, networking, AI and automation
+- Open to internship opportunities
+
+## 🛠️ Technical Skills
+
+- Cybersecurity: Kali Linux, Nmap, cURL, HTTP Analysis
+- Networking: Cisco Packet Tracer, VLAN, RIP, OSPF
+- Programming: Python, C++, HTML, CSS
+- IoT: Arduino, Wokwi, Sensor Integration
+- AI: ChatGPT, Gemini, Claude, Microsoft Copilot
+- Automation: n8n
+- Project Management: Oracle Primavera P6 Professional
+- Productivity: Microsoft 365
+
+## 📂 Academic Projects
+
+- HTTP Service Investigation – Kali Linux Security Assessment
+- IoT Vehicle Fire Detection and Emergency Response System
+- Cisco Networking Labs
+
+## 🎓 Certifications
+
+- One Million Prompters – Dubai Future Foundation
+
+## 🤝 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/muneeb-al-rsady-4434aa368/)

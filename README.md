@@ -69,3 +69,7 @@ Configured VLANs, RIP and OSPF and troubleshot network connectivity in Cisco Pac
 - **Location:** Muscat, Oman
 
 All security work is conducted in authorized lab environments.
+
+## Resume
+
+[![Download CV](https://img.shields.io/badge/Download-CV-0078D4?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Muneeb_CV_LinkedIn_GitHub.pdf)
